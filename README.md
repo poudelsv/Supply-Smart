@@ -2,7 +2,7 @@
 
 Inventory management and forecasting for clinics. SupplySmart tracks stock across storage locations, records every inventory movement, and forecasts which supplies will run short so managers know what to reorder and when.
 
-**[Live demo](https://supplysmart-prod.blackgrass-3604f914.eastus2.azurecontainerapps.io)**. The demo runs on Azure Container Apps and can take about 30 seconds to wake up on the first visit.
+**[Live demo](https://supplysmart-dev.blackgrass-3604f914.eastus2.azurecontainerapps.io)**. The demo runs on Azure Container Apps and can take about 30 seconds to wake up on the first visit.
 
 ## Features
 
@@ -68,4 +68,4 @@ docker build -t supplysmart .
 
 ## Credits
 
-SupplySmart was created by [Nate Osterfeld](https://github.com/nate-osterfeld), and this repository is a fork of [nate-osterfeld/Supply-Smart](https://github.com/nate-osterfeld/Supply-Smart). The forecasting feature described above is my contribution.
+SupplySmart was built by [Saurav Poudel](https://github.com/poudelsv) and [Nate Osterfeld](https://github.com/nate-osterfeld). This repository mirrors the shared codebase at [nate-osterfeld/Supply-Smart](https://github.com/nate-osterfeld/Supply-Smart). The forecasting feature above is my contribution; Nate built much of the remaining platform.
